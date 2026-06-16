@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title>M. Zainul Ulum | Portofolio</title>
+    <meta name="description"
+        content="Portofolio resmi M. Zainul Ulum (Zay) - Mobile & Web Developer lulusan S1 Pendidikan Teknologi Informasi Unesa, AI Prompt Engineer, dan Fotografer.">
+    <meta name="keywords"
+        content="M. Zainul Ulum, Zainul Ulum, Portofolio Zay, Web Developer Lamongan, React Native Developer, Laravel Developer, Lapas Lamongan, Unesa">
+    <meta name="author" content="M. Zainul Ulum">
+
+    <!-- Open Graph (Facebook/LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="M. Zainul Ulum | Portofolio">
+    <meta property="og:description"
+        content="Portofolio digital M. Zainul Ulum (Zay) - Developer & Kreator Konten. Lihat proyek aplikasi mobile INPRISTECH dan web SIGAP.">
+    <meta property="og:url" content="https://sites.google.com/view/portofoliozay/home">
+
+    <!-- Icon Browser -->
+    <link rel="icon" href="https://www.gstatic.com/images/branding/productlogos/sites_2026/v2/ico/sites_2026_16dp.ico">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================================================
+       NAVIGATION BAR
+       ========================================================================== -->
+    <nav class="navbar" id="nav">
+        <div class="container-wrap nav-container">
+            <a href="#home" class="nav-logo" id="nav-logo-id">ZAY<span>.</span></a>
+
+            <ul class="nav-menu" id="nav-menu-id">
+                <li><a href="#home" class="nav-link" id="link-home">Beranda</a></li>
+                <li><a href="#about" class="nav-link" id="link-about">Tentang</a></li>
+                <li><a href="#skills" class="nav-link" id="link-skills">Keahlian</a></li>
+                <li><a href="#projects" class="nav-link" id="link-projects">Proyek</a></li>
+                <li><a href="#contact" class="nav-link" id="link-contact">Kontak</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher -->
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Ganti Tema" id="theme-toggle-btn-id">
+                    <ion-icon name="sunny-outline"></ion-icon>
+                </button>
+
+
+
+                <!-- Mobile Toggle -->
+                <button class="mobile-toggle" id="mobile-menu-btn" aria-label="Buka Menu" id="mobile-toggle-btn-id">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+    <header class="hero" id="home">
+        <div class="hero-glow"></div>
+        <div class="hero-glow-2"></div>
+
+        <div class="container-wrap hero-container">
+            <div class="hero-content">
+                <div class="hero-badge" id="badge-kemnaker">
+                    <ion-icon name="ribbon-outline"></ion-icon>
+                    <span>MagangHub Batch 3 Kemnaker RI</span>
+                </div>
+
+                <h1 class="hero-title" id="main-hero-title">
+                    Halo, Saya <br>
+                    <span class="text-gradient">M. Zainul Ulum</span>
+                </h1>
+
+                <div class="hero-subtitle" id="typewriter-wrap">
+                    <span>Sebagai</span>
+                    <span class="typed-text"></span>
+                    <span class="cursor">&nbsp;</span>
+                </div>
+
+                <p class="hero-desc" id="hero-description-id">
+                    Seorang developer yang antusias di bidang teknologi dan pendidikan. Berpengalaman dalam
+                    mengembangkan aplikasi mobile <strong>INPRISTECH</strong> dan aplikasi web <strong>SIGAP</strong> di
+                    Lembaga Pemasyarakatan (Lapas) Kelas IIB Lamongan.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-primary" id="btn-hero-projects">
+                        <ion-icon name="apps-outline"></ion-icon>
+                        <span>Lihat Proyek</span>
+                    </a>
+                    <a href="#contact" class="btn-secondary" id="btn-hero-contact">
+                        <ion-icon name="chatbubble-ellipses-outline"></ion-icon>
+                        <span>Hubungi Saya</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual" id="hero-visual-id">
+                <div class="visual-container">
+                    <div class="visual-profile-bg"></div>
+                    <img src="images/profile.png" alt="M. Zainul Ulum" class="hero-profile-img"
+                        onerror="this.style.display='none';">
+                    <div class="visual-art-text">ZAY</div>
+                </div>
+
+                <!-- Floating Badges -->
+                <div class="floating-badge f-badge-1" id="float-badge-magang">
+                    <div class="badge-icon">
+                        <ion-icon name="shield-checkmark-outline"></ion-icon>
+                    </div>
+                    <div class="badge-info">
+                        <span class="badge-title">Lulus Cumlaude</span>
+                        <span class="badge-subtitle">IPK 3.73 / A</span>
+                    </div>
+                </div>
+
+                <div class="floating-badge f-badge-2" id="float-badge-unesa">
+                    <div class="badge-icon">
+                        <ion-icon name="school-outline"></ion-icon>
+                    </div>
+                    <div class="badge-info">
+                        <span class="badge-title">MagangHub Kemnaker</span>
+                        <span class="badge-subtitle">Staf Adkamtib Lapas Lamongan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       ABOUT SECTION
+       ========================================================================== -->
+    <section class="section-padding" id="about">
+        <div class="container-wrap">
+            <div class="section-header">
+                <span class="section-subtitle">Mengenal Saya</span>
+                <h2 class="section-title">Tentang Diri</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-left">
+                    <div class="about-card" id="about-card-id">
+                        <div class="about-avatar-wrap">
+                            <div class="about-avatar">
+                                <img src="images/profile.png" alt="M. Zainul Ulum" class="about-profile-img"
+                                    onerror="this.style.display='none';">
+                                <span class="about-avatar-fallback">MZ</span>
+                            </div>
+                        </div>
+
+                        <div class="about-profile">
+                            <h3>M. Zainul Ulum</h3>
+                            <span class="about-tag">Mobile & Web Developer</span>
+
+                            <ul class="about-meta">
+                                <li>
+                                    <ion-icon name="location-outline"></ion-icon>
+                                    <span>Lamongan, Jawa Timur</span>
+                                </li>
+                                <li>
+                                    <ion-icon name="mail-outline"></ion-icon>
+                                    <span>zayvseverybody@gmail.com</span>
+                                </li>
+                                <li>
+                                    <ion-icon name="logo-whatsapp"></ion-icon>
+                                    <span>0851-5647-7520</span>
+                                </li>
+                                <li>
+                                    <ion-icon name="school-outline"></ion-icon>
+                                    <span>Pendidikan TI - Unesa</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-right">
+                    <p class="about-bio" id="about-bio-text">
+                        Saya adalah lulusan S1 Pendidikan Teknologi Informasi angkatan 2020 di Universitas Negeri
+                        Surabaya jurusan Teknik Informatika dengan nilai IPK 3.73 (Cumlaude). Memiliki minat besar dalam
+                        rekayasa perangkat lunak, otomatisasi AI, pembuatan konten multimedia, dan edukasi. Saya senang
+                        mengeksplorasi hal baru, beradaptasi dengan teknologi terkini, dan siap memberikan solusi
+                        digital terbaik.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-item" id="stat-magang">
+                            <div class="stat-icon">
+                                <ion-icon name="briefcase-outline"></ion-icon>
+                            </div>
+                            <div class="stat-info">
+                                <h4>2 Proyek</h4>
+                                <p>Magang Instansi</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-item" id="stat-ipk">
+                            <div class="stat-icon">
+                                <ion-icon name="trophy-outline"></ion-icon>
+                            </div>
+                            <div class="stat-info">
+                                <h4>3.73</h4>
+                                <p>IPK Akademik</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Pendidikan & Magang -->
+                    <div class="timeline-wrap">
+                        <h3 class="timeline-title">
+                            <ion-icon name="time-outline"></ion-icon>
+                            <span>Riwayat Perjalanan</span>
+                        </h3>
+
+                        <div class="timeline">
+                            <div class="timeline-item" id="timeline-lapas">
+                                <span class="timeline-date">Maret 2026 - Juni 2026</span>
+                                <h4>Magang Nasional (MagangHub Batch 3 Kemnaker)</h4>
+                                <p class="timeline-institution">Lembaga Pemasyarakatan (Lapas) Kelas IIB Lamongan</p>
+                                <p class="timeline-desc">
+                                    Bekerja sebagai staf Administrasi Keamanan dan Ketertiban (Adkamtib). Mengembangkan
+                                    aplikasi mobile <strong>INPRISTECH</strong> untuk patroli dan inventarisasi lapas,
+                                    serta aplikasi web <strong>SIGAP</strong> untuk registrasi IMEI handphone.
+                                </p>
+                            </div>
+
+                            <div class="timeline-item" id="timeline-smk">
+                                <span class="timeline-date">Agustus 2023 - November 2023</span>
+                                <h4>Guru (Praktik Lapangan)</h4>
+                                <p class="timeline-institution">SMKN 1 SURABAYA - Kota Surabaya, Jawa Timur, Indonesia
+                                </p>
+                                <p class="timeline-desc">
+                                    Pada saat semester 7 saya melaksanakan PLP (Pengenalan Lapangan Persekolahan) di SMK
+                                    Negeri 1 Surabaya pada kompetensi keahlian Multimedia. Saya melakukan praktik
+                                    mengajar, merancang rencana pembelajaran, mengembangkan media dan bahan
+                                    pembelajaran, serta membuat asesmen pembelajaran. (IPS PLP: 3.57).
+                                </p>
+                            </div>
+
+                            <div class="timeline-item" id="timeline-soetomo">
+                                <span class="timeline-date">Semester 6</span>
+                                <h4>Praktek Kerja Lapangan (PKL)</h4>
+                                <p class="timeline-institution">RSUD Dr. Soetomo Surabaya</p>
+                                <p class="timeline-desc">
+                                    Melakukan pendampingan sistem aplikasi EMR (Electronic Medical Record) pada
+                                    instalasi rawat jalan dan inap, serta merancang sistem e-HTA berbasis web (IPS
+                                    Magang: 3.85).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       SKILLS SECTION
+       ========================================================================== -->
+    <section class="section-padding" id="skills" style="background-color: var(--bg-secondary);">
+        <div class="container-wrap">
+            <div class="section-header">
+                <span class="section-subtitle">Keahlian Utama</span>
+                <h2 class="section-title">Spesialisasi & Skill</h2>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Coding / Programming -->
+                <div class="skill-card" id="skill-coding">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap">
+                            <ion-icon name="code-slash-outline"></ion-icon>
+                        </div>
+                        <h3>Software & Coding</h3>
+                    </div>
+
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Laravel & PHP (Web)</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="80"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>React Native & Expo (Mobile)</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="75"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>MySQL & SQLite (Database)</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="80"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML, CSS & TailwindCSS</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="85"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- AI Prompt Engineering -->
+                <div class="skill-card" id="skill-ai">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap">
+                            <ion-icon name="hardware-chip-outline"></ion-icon>
+                        </div>
+                        <h3>AI Prompt Engineering</h3>
+                    </div>
+
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Siklus Prompting (ChatGPT/Claude)</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="90"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>AI Code Assistance (Debugging)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="85"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Prototyping & Dokumentasi AI</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="80"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Multimedia & Foto -->
+                <div class="skill-card" id="skill-multimedia">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap">
+                            <ion-icon name="camera-outline"></ion-icon>
+                        </div>
+                        <h3>Creative & Multimedia</h3>
+                    </div>
+
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Fotografi (Macro, Street, Sky)</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="90"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Editing Foto & Video (Premiere)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="85"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Pembuatan Storyboard & Naskah</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="75"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>3D Modeling (Unity/Blender)</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="70"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Education & Microteaching -->
+                <div class="skill-card" id="skill-edu">
+                    <div class="skill-header">
+                        <div class="skill-icon-wrap">
+                            <ion-icon name="people-outline"></ion-icon>
+                        </div>
+                        <h3>Education & Teaching</h3>
+                    </div>
+
+                    <ul class="skill-list">
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Microteaching (Metode Mengajar)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="85"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Manajemen Kelas & Komunikasi</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="80"></div>
+                            </div>
+                        </li>
+                        <li class="skill-item">
+                            <div class="skill-info">
+                                <span>Penyusunan Asesmen & Rencana</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar-bg">
+                                <div class="skill-bar-fill" data-progress="80"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       PROJECTS SECTION
+       ========================================================================== -->
+    <section class="section-padding" id="projects">
+        <div class="container-wrap">
+            <div class="section-header">
+                <span class="section-subtitle">Karya & Portofolio</span>
+                <h2 class="section-title">Daftar Proyek Pilihan</h2>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all" id="filter-all">Semua</button>
+                <button class="filter-btn" data-filter="coding" id="filter-coding">Software & Coding</button>
+                <button class="filter-btn" data-filter="creative" id="filter-creative">Multimedia & Foto</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+
+                <!-- Proyek 1: INPRISTECH -->
+                <article class="project-card" data-category="coding" id="card-inpristech">
+                    <div class="project-img-wrap">
+                        <div class="project-badge">Mobile App</div>
+                        <img src="images/inpristech.jpg" alt="INPRISTECH" class="project-img"
+                            onerror="this.style.display='none';">
+                        <ion-icon name="phone-portrait-outline" class="project-placeholder-icon"></ion-icon>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">INPRISTECH (Integrated Prison Security & Tech)</h3>
+                        <p class="project-desc">
+                            Aplikasi mobile untuk operasional dan keamanan Lapas Kelas IIB Lamongan. Mengintegrasikan
+                            modul GPS Patrol, Inventra (Inventaris Senjata/Keamanan), dan Priass (Asset Kantor) dengan
+                            pengamanan berbasis Role Access.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Expo</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Expo Router</span>
+                        </div>
+                        <button class="project-btn-detail" data-project="inpristech" id="btn-detail-inpristech">
+                            <span>Detail Proyek</span>
+                            <ion-icon name="arrow-forward-outline"></ion-icon>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Proyek 2: SIGAP -->
+                <article class="project-card" data-category="coding" id="card-sigap">
+                    <div class="project-img-wrap">
+                        <div class="project-badge">Web App</div>
+                        <img src="images/sigap.png" alt="SIGAP" class="project-img"
+                            onerror="this.style.display='none';">
+                        <ion-icon name="globe-outline" class="project-placeholder-icon"></ion-icon>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SIGAP (Sistem Registrasi & Verifikasi HP)</h3>
+                        <p class="project-desc">
+                            Web Laravel untuk mengontrol perangkat seluler yang masuk ke Lapas Lamongan. Mendukung
+                            pencatatan IMEI ganda, upload foto pemilik/HP, generate QR Code otomatis, dan verifikasi
+                            instan via scan QR.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">TailwindCSS</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <button class="project-btn-detail" data-project="sigap" id="btn-detail-sigap">
+                            <span>Detail Proyek</span>
+                            <ion-icon name="arrow-forward-outline"></ion-icon>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Proyek 3: Desain Grafis & Kreatif -->
+                <article class="project-card" data-category="creative" id="card-desain-kreatif">
+                    <div class="project-img-wrap">
+                        <div class="project-badge">Desain Grafis</div>
+                        <img src="images/desain1.png" alt="Desain Grafis & Kreatif" class="project-img"
+                            onerror="this.style.display='none';">
+                        <ion-icon name="brush-outline" class="project-placeholder-icon"></ion-icon>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Desain Grafis & Kreatif</h3>
+                        <p class="project-desc">
+                            Pembuatan materi desain visual publikasi, mock-up branding logo, aset ilustrasi vector, serta rancangan antarmuka pengguna (UI/UX) kreatif yang memadukan estetika modern.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Photoshop</span>
+                            <span class="tech-tag">Illustrator</span>
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">Branding</span>
+                        </div>
+                        <button class="project-btn-detail" data-project="desainkreatif" id="btn-detail-desainkreatif">
+                            <span>Detail Proyek</span>
+                            <ion-icon name="arrow-forward-outline"></ion-icon>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Proyek 4: AI Prompt Engineering & Vibe Coding -->
+                <article class="project-card" data-category="coding" id="card-aiengineer">
+                    <div class="project-img-wrap">
+                        <div class="project-badge">AI & Vibe Coding</div>
+                        <img src="images/ai.png" alt="AI Prompt Engineering & Vibe Coding" class="project-img"
+                            onerror="this.style.display='none';">
+                        <ion-icon name="hardware-chip-outline" class="project-placeholder-icon"></ion-icon>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AI Prompt Engineering & Vibe Coding</h3>
+                        <p class="project-desc">
+                            Penerapan teknik prompting terstruktur (ChatGPT & Claude) serta metode Vibe Coding untuk melakukan prototyping aplikasi, melokalisasi error kode secara cepat, dan menyusun basis data skripsi secara efisien.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">ChatGPT / Claude</span>
+                            <span class="tech-tag">Vibe Coding</span>
+                            <span class="tech-tag">Prompting</span>
+                            <span class="tech-tag">Debugging</span>
+                        </div>
+                        <button class="project-btn-detail" data-project="aiengineer" id="btn-detail-aiengineer">
+                            <span>Detail Proyek</span>
+                            <ion-icon name="arrow-forward-outline"></ion-icon>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Proyek 5: Multistudio Game -->
+                <article class="project-card" data-category="coding" id="card-multistudio">
+                    <div class="project-img-wrap">
+                        <div class="project-badge">3D Game</div>
+                        <img src="images/multistudio.png" alt="Multistudio Game" class="project-img"
+                            onerror="this.style.display='none';">
+                        <ion-icon name="game-controller-outline" class="project-placeholder-icon"></ion-icon>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Multistudio Virtual Game</h3>
+                        <p class="project-desc">
+                            Game simulasi edukasi 3D pengenalan peralatan studio kreatif (Studio Musik, Foto, Podcast,
+                            Rekaman) berbasis Unity. User dapat menjelajahi ruang studio virtual dan mempelajari alat
+                            secara visual.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Unity 3D</span>
+                            <span class="tech-tag">C#</span>
+                            <span class="tech-tag">Blender 3D</span>
+                        </div>
+                        <button class="project-btn-detail" data-project="multistudio" id="btn-detail-multistudio">
+                            <span>Detail Proyek</span>
+                            <ion-icon name="arrow-forward-outline"></ion-icon>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CONTACT SECTION
+       ========================================================================== -->
+    <section class="section-padding" id="contact" style="background-color: var(--bg-secondary);">
+        <div class="container-wrap">
+            <div class="section-header">
+                <span class="section-subtitle">Hubungi Saya</span>
+                <h2 class="section-title">Mari Berdiskusi</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <!-- WhatsApp -->
+                    <div class="contact-card" id="contact-wa">
+                        <div class="contact-icon">
+                            <ion-icon name="logo-whatsapp"></ion-icon>
+                        </div>
+                        <div class="contact-details">
+                            <h3>WhatsApp / Telepon</h3>
+                            <p>0851-5647-7520</p>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="contact-card" id="contact-email">
+                        <div class="contact-icon">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Alamat Email</h3>
+                            <p>zayvseverybody@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Instagram -->
+                    <div class="contact-card" id="contact-ig">
+                        <div class="contact-icon">
+                            <ion-icon name="logo-instagram"></ion-icon>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Instagram Resmi</h3>
+                            <p>@zayyy.id</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrap" id="contact-form-container">
+                    <form class="contact-form" id="contact-form-el">
+                        <h3>Kirim Pesan Langsung</h3>
+
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nama Lengkap</label>
+                            <input type="text" id="name" class="form-control" placeholder="Nama Anda..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Aktif</label>
+                            <input type="email" id="email" class="form-control" placeholder="email@contoh.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Isi Pesan</label>
+                            <textarea id="message" class="form-control"
+                                placeholder="Tuliskan pesan atau penawaran kerja sama di sini..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="btn-submit-form">
+                            <ion-icon name="paper-plane-outline"></ion-icon>
+                            <span>Kirim Pesan</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+    <footer class="footer">
+        <div class="container-wrap footer-content">
+            <div>
+                <a href="#home" class="footer-logo" id="footer-logo-id">ZAY<span>.</span></a>
+                <p class="footer-copyright" style="margin-top: 10px;">© 2026 Portofolio Zay. All Rights Reserved.</p>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com/TheDaydreaming" target="_blank" class="social-link" aria-label="GitHub"
+                    id="footer-github">
+                    <ion-icon name="logo-github"></ion-icon>
+                </a>
+                <a href="https://instagram.com/zayyy.id" target="_blank" class="social-link" aria-label="Instagram"
+                    id="footer-instagram">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                </a>
+                <a href="https://wa.me/6285156477520" target="_blank" class="social-link" aria-label="WhatsApp"
+                    id="footer-whatsapp">
+                    <ion-icon name="logo-whatsapp"></ion-icon>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+       MODAL DETAIL PROYEK (HTML CONTAINER CONTAINER)
+       ========================================================================== -->
+    <div class="modal-project" id="modal-project-detail">
+        <div class="modal-box">
+            <button class="modal-close" aria-label="Tutup Detail">
+                <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrap">
+                <ion-icon name="code-working-outline"></ion-icon>
+            </div>
+
+            <div class="modal-body">
+                <h3 class="modal-title">Nama Proyek</h3>
+
+                <div class="modal-meta">
+                    <div class="modal-meta-item">
+                        <ion-icon name="folder-open-outline"></ion-icon>
+                        <span class="modal-category-text">Kategori</span>
+                    </div>
+                </div>
+
+                <p class="modal-desc">Deskripsi lengkap proyek akan dimasukkan secara dinamis menggunakan JavaScript.
+                </p>
+
+                <div class="modal-features">
+                    <h4>Fitur & Fungsionalitas Utama:</h4>
+                    <ul class="modal-features-list">
+                        <!-- List dinamis -->
+                    </ul>
+                </div>
+
+                <!-- Dynamic Project Design Gallery -->
+                <div class="modal-gallery-wrap" id="modal-gallery-wrapper" style="display: none;">
+                    <h4>Galeri Karya Desain:</h4>
+                    <div class="modal-gallery-grid" id="modal-gallery-grid-id">
+                        <!-- Gambar dinamis -->
+                    </div>
+                </div>
+
+                <h4 class="modal-tech-title">Teknologi yang Digunakan:</h4>
+                <div class="modal-tech-wrap">
+                    <!-- Tags dinamis -->
+                </div>
+
+                <a href="#" class="modal-btn-link">
+                    <ion-icon name="logo-github"></ion-icon>
+                    <span>Lihat Proyek</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       TOAST NOTIFICATION
+       ========================================================================== -->
+    <div class="toast" id="toast-notification">
+        <ion-icon name="information-circle-outline"></ion-icon>
+        <span>Notifikasi Toast</span>
+    </div>
+
+    <!-- Ionicons Script Load -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- Custom Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
