@@ -655,6 +655,15 @@ a {
     color: var(--gold);
 }
 
+.about-meta-link {
+    transition: var(--transition-fast);
+}
+
+.about-meta-link:hover {
+    color: var(--gold);
+    text-decoration: underline;
+}
+
 .about-right {
     display: flex;
     flex-direction: column;
@@ -1255,6 +1264,20 @@ a {
     display: flex;
     align-items: center;
     gap: 20px;
+    transition: var(--transition-smooth);
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    background: rgba(238, 191, 99, 0.05);
+    box-shadow: 0 10px 30px rgba(238, 191, 99, 0.08);
+}
+
+.contact-card:hover .contact-icon {
+    background: var(--gold);
+    color: var(--navy);
+    transform: scale(1.05);
 }
 
 .contact-icon {
@@ -1267,6 +1290,7 @@ a {
     align-items: center;
     justify-content: center;
     font-size: 24px;
+    transition: var(--transition-smooth);
 }
 
 .contact-details h3 {
