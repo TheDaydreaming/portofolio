@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Cek preferensi tema sebelumnya dari localStorage atau setting default gelap
     const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
-    
+
     if (savedTheme === 'light') {
         applyLightTheme();
     } else {
@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
         document.body.classList.add('light-mode');
         themeIcon.setAttribute('name', 'moon-outline');
         localStorage.setItem('portfolio-theme', 'light');
-        
+
         // Update CSS Variables untuk Light Mode
         root.style.setProperty('--bg-primary', 'var(--bg-light-primary)');
         root.style.setProperty('--bg-secondary', 'var(--bg-light-secondary)');
@@ -47,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
         document.body.classList.remove('light-mode');
         themeIcon.setAttribute('name', 'sunny-outline');
         localStorage.setItem('portfolio-theme', 'dark');
-        
+
         // Restore CSS Variables ke Dark Mode
         root.style.setProperty('--bg-primary', 'var(--bg-dark-primary)');
         root.style.setProperty('--bg-secondary', 'var(--bg-dark-secondary)');
@@ -92,9 +92,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================================================
     const typedTextSpan = document.querySelector(".typed-text");
     const textArray = [
-        "Mobile App Developer", 
-        "Web Developer", 
-        "AI Prompt Engineer", 
+        "Mobile App Developer",
+        "Web Developer",
+        "AI Prompt Engineer",
         "Photographer"
     ];
     const typingDelay = 100;
@@ -163,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             projectCards.forEach(card => {
                 const category = card.getAttribute('data-category');
-                
+
                 if (filterValue === 'all' || category === filterValue) {
                     card.style.display = 'flex';
                     // Animasi masuk ringan
@@ -193,6 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
         inpristech: {
             title: "INPRISTECH - Integrated Prison Security & Technology",
             category: "Aplikasi Mobile (Internship)",
+            image: "images/inpristech.jpg",
             tech: ["React Native", "Expo", "TypeScript", "Expo Router", "AsyncStorage", "Reanimated"],
             desc: "INPRISTECH adalah platform digital terintegrasi yang dirancang khusus untuk meningkatkan efisiensi operasional dan keamanan di lingkungan Lembaga Pemasyarakatan (Lapas). Dikembangkan selama program magang nasional MagangHub Batch 3 Kemnaker RI di Lapas Kelas IIB Lamongan. Aplikasi ini membagi fungsi berdasarkan hak akses pengguna secara ketat (Role-Based Access Control) untuk menjamin privasi dan keamanan data sensitif Lapas.",
             features: [
@@ -206,6 +207,7 @@ document.addEventListener('DOMContentLoaded', () => {
         sigap: {
             title: "SIGAP - Sistem Registrasi & Verifikasi HP Pengunjung",
             category: "Aplikasi Web (Internship)",
+            image: "images/sigap.png",
             tech: ["Laravel", "PHP", "TailwindCSS", "MySQL", "Yajra DataTables", "SimpleQRCode"],
             desc: "SIGAP dirancang sebagai solusi penanganan ponsel pintar (HP) milik pengunjung maupun petugas di dalam Lapas Kelas IIB Lamongan. Ponsel merupakan barang yang sangat diawasi di Lapas, sehingga SIGAP mempermudah proses pencatatan, verifikasi, dan audit secara transparan. Aplikasi ini terbukti mempercepat alur masuk pengunjung dan meminimalisir kesalahan manual pencatatan IMEI.",
             features: [
@@ -221,7 +223,8 @@ document.addEventListener('DOMContentLoaded', () => {
         desainkreatif: {
             title: "Desain Grafis & Kreatif",
             category: "Karya Creative & Multimedia",
-            tech: ["Photoshop", "Illustrator", "Figma", "Branding", "UI/UX Design"],
+            image: "images/poster1.png",
+            tech: ["Adobe Illustrator", "Canva", "Figma"],
             desc: "Kumpulan karya desain grafis dan aset visual kreatif yang memadukan estetika modern dan komunikasi visual efektif. Proyek ini mencakup pembuatan poster publikasi, visual branding logo, aset ilustrasi vector, hingga rancangan antarmuka pengguna (UI/UX) premium untuk aplikasi web dan mobile.",
             features: [
                 "Desain Poster & Media Publikasi: Menggunakan prinsip tata letak dan tipografi harmonis untuk publikasi media.",
@@ -230,11 +233,20 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Aset Vektor Kreatif: Membuat grafis vektor kustom, ikon set, dan ilustrasi digital beresolusi tinggi."
             ],
             github: "#",
-            gallery: ["images/desain1.png", "images/desain2.png", "images/desain3.png"]
+            gallery: [
+                "images/poster1.png",
+                "images/poster2.png",
+                "images/poster3.png",
+                "images/poster4.png",
+                "images/poster5.png",
+                "images/poster6.png",
+                "images/poster7.png"
+            ]
         },
         aiengineer: {
             title: "AI Prompt Engineering & Vibe Coding",
             category: "Keahlian AI & Software",
+            image: "images/ai.png",
             tech: ["LLMs (ChatGPT, Claude)", "Vibe Coding", "Prompt Design", "AI Integration", "Fast Prototyping"],
             desc: "Sebagai AI Prompt Engineer yang menguasai metode Vibe Coding, Zainul memanfaatkan kecerdasan buatan (Artificial Intelligence) untuk menulis kode program, menyelesaikan bug secara cepat, merancang database relasional, dan mendokumentasikan aplikasi skripsi. Dengan teknik prompt terstruktur, siklus pengembangan perangkat lunak dapat dipercepat secara dramatis.",
             features: [
@@ -247,6 +259,7 @@ document.addEventListener('DOMContentLoaded', () => {
         multistudio: {
             title: "Multistudio Game - Simulator Edukasi Virtual 3D",
             category: "Game 3D & Simulator",
+            image: "images/multistudio.png",
             tech: ["Unity 3D", "C#", "Blender", "3D Modeling"],
             desc: "Game Multistudio adalah game edukasi berbasis virtual simulator 3D yang dirancang untuk memperkenalkan berbagai jenis studio produksi kreatif beserta peralatan teknis di dalamnya. Game ini membantu calon kreator konten, pelajar multimedia, atau masyarakat umum memahami peralatan studio secara visual dan interaktif tanpa memerlukan perangkat fisik yang mahal.",
             features: [
@@ -269,6 +282,40 @@ document.addEventListener('DOMContentLoaded', () => {
                 modal.querySelector('.modal-title').textContent = data.title;
                 modal.querySelector('.modal-category-text').textContent = data.category;
                 modal.querySelector('.modal-desc').textContent = data.desc;
+
+                // Render Cover Image or Icon
+                const coverImg = document.getElementById('modal-cover-img-id');
+                const coverIcon = document.getElementById('modal-cover-icon-id');
+
+                if (data.image) {
+                    coverImg.src = data.image;
+                    coverImg.style.display = 'block';
+                    coverIcon.style.display = 'none';
+
+                    // Set correct icon for fallback in case image load fails
+                    if (projectId === 'desainkreatif') {
+                        coverIcon.setAttribute('name', 'brush-outline');
+                    } else if (projectId === 'multistudio') {
+                        coverIcon.setAttribute('name', 'game-controller-outline');
+                    } else if (projectId === 'aiengineer') {
+                        coverIcon.setAttribute('name', 'hardware-chip-outline');
+                    } else {
+                        coverIcon.setAttribute('name', 'code-working-outline');
+                    }
+                } else {
+                    coverImg.style.display = 'none';
+                    coverIcon.style.display = 'block';
+
+                    if (projectId === 'desainkreatif') {
+                        coverIcon.setAttribute('name', 'brush-outline');
+                    } else if (projectId === 'multistudio') {
+                        coverIcon.setAttribute('name', 'game-controller-outline');
+                    } else if (projectId === 'aiengineer') {
+                        coverIcon.setAttribute('name', 'hardware-chip-outline');
+                    } else {
+                        coverIcon.setAttribute('name', 'code-working-outline');
+                    }
+                }
 
                 // Render Tech Tags
                 const techWrap = modal.querySelector('.modal-tech-wrap');
